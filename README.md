@@ -113,5 +113,8 @@ pytest tests
 
 ## Também neste repositório
 
-- [`lg-tv-hub/`](lg-tv-hub/README.md): **Stream Hub**, uma tela inicial para TV LG (webOS) que abre
-  Netflix, Prime Video, Disney+, Paramount+, HBO Max, Crunchyroll e Apple TV com o controle.
+- [`lg-tv-otimizacao/`](lg-tv-otimizacao/README.md): **otimização da TV LG 50UN7310PSC (webOS 5)**:
+  ajustes de desempenho e privacidade, bloqueio de anúncios por DNS, YouTube sem anúncios e scripts
+  de instalação.
+- [`lg-tv-hub/`](lg-tv-hub/README.md): **Stream Hub**, uma tela única para TV LG com todos os
+  streamings, o que está em alta em cada um no Brasil, Minha lista e todos os apps.

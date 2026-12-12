@@ -1,0 +1,27 @@
+! Lista de bloqueio para TV LG webOS (testada para o perfil da 50UN7310PSC, webOS 5)
+! Formato: sintaxe Adblock (||dominio^), aceita por AdGuard Home, Pi-hole v6, NextDNS,
+! ControlD e uBlock. Cada regra bloqueia também todos os subdomínios.
+!
+! NÃO bloqueie lgappstv.com nem lgtvsdp.com: a LG Content Store, o login na conta LG e a
+! instalação de apps param de funcionar.
+
+! ---------- NÍVEL 1: seguro (anúncios, rastreamento e ACR) ----------
+! Banners e anúncios da tela inicial e do LG Channels
+||lgsmartad.com^
+! Reconhecimento de conteúdo (ACR / "Live Plus"): a TV "olha" o que passa na tela
+! e envia para análise (a LG comprou a Alphonso em 2020; hoje é a LG Ad Solutions).
+! Além de privacidade, gasta processamento em segundo plano.
+||alphonso.tv^
+
+! ---------- NÍVEL 2: moderado (recomendações e "sugestões" da tela inicial) ----------
+! Remova o "! " do começo das linhas abaixo para ativar. Se algo da tela inicial da LG
+! parar de carregar e fizer falta, volte a comentar.
+! ||lgtvcommon.com^
+! ||nextlgsdp.com^
+! ||ibis.lgappstv.com^
+
+! ---------- OPCIONAL: atualizações de firmware ----------
+! Bloquear impede que a LG atualize o sistema sozinha. Só ative se você quiser manter
+! a versão atual de propósito (por exemplo, para não perder a possibilidade de root).
+! Você deixa de receber correções de segurança.
+! ||snu.lge.com^
